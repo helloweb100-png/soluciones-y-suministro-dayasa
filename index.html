@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pruebas eléctricas y mantenimiento de transformadores | DAYASA</title>
+<meta name="description" content="DAYASA en Coatzacoalcos, Ver.: pruebas eléctricas, diagnóstico y mantenimiento de motores, transformadores, subestaciones y relevadores. Cotice por WhatsApp.">
+<meta name="theme-color" content="#0A1330">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Soluciones y Suministros DAYASA">
+<meta property="og:title" content="DAYASA · Que su planta nunca pierda el pulso">
+<meta property="og:description" content="Pruebas eléctricas, diagnóstico y mantenimiento de motores, transformadores y subestaciones en Coatzacoalcos, Veracruz.">
+<meta property="og:image" content="assets/img/022-whatsapp-image-20261210-011230.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DAYASA · Pruebas eléctricas y mantenimiento industrial">
+<meta name="twitter:description" content="Medimos, diagnosticamos y reparamos motores, transformadores y subestaciones antes de que una falla pare su operación.">
+<meta name="twitter:image" content="assets/img/022-whatsapp-image-20261210-011230.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Soluciones y Suministros DAYASA S.A. de C.V.",
+  "description": "Pruebas eléctricas, diagnóstico y mantenimiento de motores, transformadores, subestaciones y relevadores de protección. Renta de generadores y maniobras industriales.",
+  "image": "assets/logo.png",
+  "telephone": ["+52 921 203 1819", "+52 921 215 5356"],
+  "email": "dayasasolucionesysuministros@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Avenida del Puente 132, Col. Las Américas",
+    "postalCode": "96490",
+    "addressLocality": "Coatzacoalcos",
+    "addressRegion": "Veracruz",
+    "addressCountry": "MX"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "opens": "08:00",
+    "closes": "17:00"
+  },
+  "areaServed": "MX",
+  "sameAs": ["https://www.tiktok.com/@suministrosatm"]
+}
+</script>
+</head>
+<body>
+
+<!-- Sprite de iconos -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="ico-mark" viewBox="0 0 40 40">
+      <rect width="40" height="40" rx="10" fill="#14275C"/>
+      <polygon points="20,6 33,27 7,27" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="20,14 26,24 14,24" fill="#D9A21B"/>
+      <path d="M6 34H14L17 30L21 37L24 34H34" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="ico-wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16.04 3C8.84 3 3 8.8 3 15.96c0 2.28.6 4.5 1.74 6.46L3 29l6.76-1.7a13.1 13.1 0 0 0 6.28 1.6C23.2 28.9 29 23.1 29 15.96 29 8.8 23.2 3 16.04 3Zm0 23.7c-1.96 0-3.88-.52-5.56-1.5l-.4-.24-4.02 1 1.06-3.9-.26-.4a10.6 10.6 0 0 1-1.64-5.7C5.22 10.1 10.04 5.3 16.04 5.3c5.96 0 10.76 4.8 10.76 10.66 0 5.94-4.8 10.74-10.76 10.74Zm5.9-8c-.32-.16-1.9-.94-2.2-1.04-.3-.12-.5-.16-.72.16-.2.32-.84 1.04-1.02 1.26-.2.2-.38.24-.7.08-.32-.16-1.36-.5-2.58-1.6-.96-.84-1.6-1.9-1.8-2.2-.18-.32-.02-.5.14-.66.14-.14.32-.38.48-.56.16-.2.2-.32.32-.54.1-.2.04-.4-.04-.56-.08-.16-.72-1.74-1-2.38-.26-.62-.52-.54-.72-.54h-.6c-.2 0-.56.08-.84.4-.3.32-1.12 1.1-1.12 2.66 0 1.58 1.14 3.1 1.3 3.3.16.2 2.24 3.4 5.4 4.76.76.34 1.34.52 1.8.66.76.24 1.44.2 2 .12.6-.1 1.9-.78 2.16-1.52.28-.74.28-1.38.2-1.5-.08-.14-.3-.22-.62-.38Z"/></symbol>
+  </defs>
+</svg>
+
+<!-- Cargador: prueba de arranque -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__half loader__half--t"></div>
+  <div class="loader__half loader__half--b"></div>
+  <div class="loader__grid"></div>
+  <div class="loader__core">
+    <div class="loader__card"><img src="assets/logo.png" alt="" width="220" height="113"></div>
+    <svg class="loader__ecg" viewBox="0 0 300 50" fill="none" aria-hidden="true">
+      <path pathLength="1" d="M0 28H70L82 28L92 8L106 44L118 22L128 28H190L202 28L212 12L224 40L234 28H300" stroke="#F2CB5A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <p class="loader__read">ENERGIZANDO · <span id="ldNum">000</span>%</p>
+    <div class="loader__ph"><i></i><i></i><i></i></div>
+  </div>
+</div>
+
+<div class="progress" id="bar" aria-hidden="true"></div>
+
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="hdr" id="hdr" data-theme="dark">
+  <div class="container hdr__in">
+    <a class="brand" href="#inicio" aria-label="DAYASA, ir al inicio">
+      <svg class="brand__ico" width="40" height="40" aria-hidden="true"><use href="#ico-mark"/></svg>
+      <span class="brand__txt"><b>DAYASA</b><small>Soluciones y Suministros</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#laboratorio">Laboratorio</a>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn--gold btn--sm hdr__cta" href="#contacto" data-wa="Hola, quiero mi diagnóstico. Me interesa que revisen un equipo eléctrico en mi planta.">Quiero mi diagnóstico</a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__nav" aria-label="Menú móvil">
+    <a href="#servicios" style="--i:0">Servicios</a>
+    <a href="#laboratorio" style="--i:1">Laboratorio</a>
+    <a href="#trabajos" style="--i:2">Trabajos</a>
+    <a href="#proceso" style="--i:3">Proceso</a>
+    <a href="#senales" style="--i:4">Autodiagnóstico</a>
+    <a href="#contacto" style="--i:5">Contacto</a>
+  </nav>
+  <a class="btn btn--gold menu__cta" href="#contacto" data-wa="Hola, quiero mi diagnóstico. Me interesa que revisen un equipo eléctrico en mi planta." style="--i:6">Quiero mi diagnóstico</a>
+</div>
+
+<nav class="dots" id="dots" aria-label="Secciones de la página">
+  <a href="#inicio" data-label="Inicio"></a>
+  <a href="#manifiesto" data-label="Por qué existimos"></a>
+  <a href="#servicios" data-label="Servicios"></a>
+  <a href="#taller" data-label="Taller"></a>
+  <a href="#laboratorio" data-label="Laboratorio"></a>
+  <a href="#cifras" data-label="Por qué DAYASA"></a>
+  <a href="#trabajos" data-label="Trabajos"></a>
+  <a href="#proceso" data-label="Proceso"></a>
+  <a href="#senales" data-label="Autodiagnóstico"></a>
+  <a href="#contacto" data-label="Contacto"></a>
+</nav>
+
+<main id="main">
+
+<!-- ========== HERO ========== -->
+<section class="hero dark" id="inicio" data-theme="dark" aria-labelledby="h1">
+  <div class="hero__bg" aria-hidden="true"><div class="hero__grid"></div></div>
+  <canvas class="hero__cv" id="cvHero" aria-hidden="true"></canvas>
+  <div class="container hero__in">
+    <div class="hero__copy">
+      <p class="eyebrow rh" style="--d:0ms"><i class="dot-live"></i>Pruebas eléctricas · Diagnóstico · Mantenimiento</p>
+      <h1 id="h1" class="hero__h1">
+        <span class="ln"><span class="w"><span style="--i:0">QUE</span></span> <span class="w"><span style="--i:1">SU</span></span> <span class="w"><span style="--i:2">PLANTA</span></span></span>
+        <span class="ln"><span class="w"><span style="--i:3">NUNCA</span></span> <span class="w"><span style="--i:4">PIERDA</span></span></span>
+        <span class="ln"><span class="w"><span style="--i:5">EL</span></span> <span class="w"><span style="--i:6" class="gold-txt">PULSO.</span></span></span>
+      </h1>
+      <svg class="hero__ecg rh" style="--d:500ms" viewBox="0 0 320 40" fill="none" aria-hidden="true"><path pathLength="1" d="M0 22H96L108 22L118 6L132 36L144 18L154 22H320" stroke="#F2CB5A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <p class="hero__sub rh" style="--d:600ms">Soluciones y Suministros DAYASA mantiene vivos los motores, transformadores y subestaciones de la industria mecánico‑eléctrica del país: medimos, diagnosticamos y reparamos antes de que una falla pare su operación.</p>
+      <div class="hero__btns rh" style="--d:700ms">
+        <a class="btn btn--gold" href="#contacto" data-wa="Hola, quiero mi diagnóstico. Me interesa que revisen un equipo eléctrico en mi planta.">Quiero mi diagnóstico</a>
+        <a class="btn btn--ghost" href="#laboratorio">Ver qué podemos probar</a>
+      </div>
+      <p class="hero__micro rh" style="--d:800ms">Lun–Vie 8:00–17:00 · Coatzacoalcos, Veracruz</p>
+    </div>
+
+    <div class="lens" id="lens" aria-hidden="false">
+      <div class="lens__tilt" id="lensTilt">
+        <div class="z z1"><svg class="lens__ring" viewBox="-100 -100 200 200" aria-hidden="true"><g id="ringMarks" stroke="#9AA8CC" stroke-width=".7"></g></svg></div>
+        <div class="z z2"><svg class="lens__dash" viewBox="-100 -100 200 200" aria-hidden="true"><circle r="88" fill="none" stroke="#D9A21B" stroke-width="1.2" stroke-dasharray="2 5"/></svg></div>
+        <div class="z z3"><div class="lens__disc"><img src="assets/img/022-whatsapp-image-20261210-011230.jpg" alt="Devanado de estator de un motor eléctrico visto por dentro, en giro continuo" width="900" height="1200" fetchpriority="high" decoding="async"></div></div>
+        <div class="z z4"><div class="orbit orbit--1"><i></i></div><div class="orbit orbit--2"><i></i></div><div class="orbit orbit--3"><i></i></div></div>
+        <div class="z z5 chip-wrap chip-wrap--1"><span class="chip chip--a">Baja · Media · Alta tensión</span></div>
+        <div class="z z5 chip-wrap chip-wrap--2"><span class="chip chip--b">13 pruebas eléctricas</span></div>
+        <div class="z z5 chip-wrap chip-wrap--3"><span class="chip chip--c">Taller + campo</span></div>
+        <div class="z z6 sim-wrap">
+          <div class="sim" aria-label="Simulación decorativa de diagnóstico">
+            <p class="sim__t">Simulación de diagnóstico</p>
+            <ul id="sim">
+              <li><span>Resistencia de aislamiento</span><em class="bar"><i></i></em><b>✓</b></li>
+              <li><span>Relación de transformación</span><em class="bar"><i></i></em><b>✓</b></li>
+              <li><span>Termografía</span><em class="bar"><i></i></em><b>✓</b></li>
+              <li><span>Faseo</span><em class="bar"><i></i></em><b>✓</b></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a class="scrollcue rh" style="--d:900ms" href="#manifiesto" aria-label="Bajar al contenido"><span></span></a>
+</section>
+
+<!-- ========== CINTA DE PRUEBAS ========== -->
+<section class="marquee" id="cinta" data-theme="light" aria-label="Pruebas eléctricas que realizamos">
+  <div class="marquee__row marquee__row--a">
+    <div class="marquee__track">
+      <ul class="marquee__set">
+        <li>Resistencia de aislamiento</li>
+        <li>Resistencia óhmica</li>
+        <li>Prueba de impulso (surge)</li>
+        <li>Relación de transformación TTR</li>
+        <li>Termografías</li>
+        <li>Inyección de corriente</li>
+        <li>Electrónica de potencia</li>
+        <li>Interruptores</li>
+        <li>Sistemas de tierras</li>
+        <li>Faseo</li>
+        <li>Calidad de la energía</li>
+        <li>Factor de potencia</li>
+        <li>Rigidez dieléctrica</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ========== MANIFIESTO ========== -->
+<section class="sec manif light" id="manifiesto" data-theme="light" aria-labelledby="h-manif">
+  <div class="container manif__grid">
+    <div class="manif__txt">
+      <p class="label rv">// 01 · Por qué existimos</p>
+      <h2 class="manif__h2" id="h-manif"><span id="mText">Una falla eléctrica no avisa. Un diagnóstico sí. En DAYASA medimos, probamos y reparamos motores, transformadores y subestaciones para que su equipo trabaje cuando usted lo necesita, no cuando le toca fallar.</span></h2>
+      <ul class="cycle" id="cycle">
+        <li class="rv" style="--d:0ms"><b>Predictivo</b><span>Detectamos la falla antes de que ocurra.</span></li>
+        <li class="rv" style="--d:100ms"><b>Preventivo</b><span>Mantenemos su equipo en condición de trabajar.</span></li>
+        <li class="rv" style="--d:200ms"><b>Correctivo</b><span>Lo reparamos en taller o en su planta, con pruebas finales.</span></li>
+      </ul>
+      <a class="btn btn--navy rv" href="#contacto" data-wa="Hola, estoy listo para evitar un paro. Quiero que revisen mis equipos eléctricos.">Estoy listo para evitar el paro</a>
+    </div>
+    <div class="manif__ring rv-s" id="ring">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Ciclo de mantenimiento: predictivo, preventivo y correctivo">
+        <g class="ring__spin">
+          <g transform="rotate(-90 100 100)">
+            <circle class="arc arc--0" cx="100" cy="100" r="80" pathLength="100" fill="none" stroke="#14275C" stroke-width="10" stroke-linecap="round"/>
+            <circle class="arc arc--1" cx="100" cy="100" r="80" pathLength="100" fill="none" stroke="#D9A21B" stroke-width="10" stroke-linecap="round" transform="rotate(120 100 100)"/>
+            <circle class="arc arc--2" cx="100" cy="100" r="80" pathLength="100" fill="none" stroke="#4F8CFF" stroke-width="10" stroke-linecap="round" transform="rotate(240 100 100)"/>
+          </g>
+        </g>
+        <g class="ring__tri"><polygon points="100,62 132,118 68,118" fill="#D9A21B"/><polygon points="100,78 118,108 82,108" fill="#14275C"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SERVICIOS (riel horizontal) ========== -->
+<section class="svc light2" id="servicios" data-theme="light" aria-labelledby="h-svc">
+  <div class="svc__pin" id="svcPin">
+    <div class="svc__track" id="svcTrack">
+      <div class="svc__intro">
+        <p class="label">// 02 · Servicios</p>
+        <h2 id="h-svc">Siete líneas de servicio. Un solo responsable.</h2>
+        <p>Del diagnóstico al embobinado, de la subestación al taller: todo bajo la misma puerta.</p>
+        <div class="svc__count"><b id="svcNum">01</b><span>/ 07</span></div>
+        <div class="svc__bar"><i id="svcBar"></i></div>
+        <p class="svc__hint">Deslice para ver todas →</p>
+      </div>
+
+      <article class="svc-card mk">
+        <div class="svc-card__media"><img class="svc-card__img" src="assets/img/007-whatsapp-image-20261210-002311.jpg" alt="Estator de motor eléctrico rojo recibiendo mantenimiento en taller" width="900" height="1200" loading="lazy" decoding="async" style="object-position:40% 50%"></div>
+        <span class="svc-card__num">01</span>
+        <div class="svc-card__body"><span class="pill">BT · MT · AT</span><h3>Motores eléctricos</h3><p>Mantenimiento predictivo, preventivo y correctivo, con embobinado y reparación.</p></div>
+      </article>
+      <article class="svc-card mk">
+        <div class="svc-card__media"><img class="svc-card__img" src="assets/img/009-whatsapp-image-20261210-002312.jpg" alt="Equipo de DAYASA frente a un transformador de potencia en subestación" width="900" height="1200" loading="lazy" decoding="async" style="object-position:50% 28%"></div>
+        <span class="svc-card__num">02</span>
+        <div class="svc-card__body"><span class="pill">BT · MT · AT</span><h3>Transformadores</h3><p>Mantenimiento predictivo, preventivo y correctivo, con embobinado y pruebas finales.</p></div>
+      </article>
+      <article class="svc-card mk">
+        <div class="svc-card__media"><img class="svc-card__img" src="assets/img/005-whatsapp-image-20261210-002311.jpg" alt="Técnico realizando pruebas eléctricas en campo con equipo de medición" width="1600" height="1067" loading="lazy" decoding="async" style="object-position:50% 40%"></div>
+        <span class="svc-card__num">03</span>
+        <div class="svc-card__body"><span class="pill">13 pruebas</span><h3>Pruebas eléctricas y diagnóstico</h3><p>Aislamiento, relación de transformación, factor de potencia, rigidez dieléctrica, calidad de la energía y más: 13 pruebas para ver lo que el ojo no ve.</p></div>
+      </article>
+      <article class="svc-card svc-card--art mk">
+        <div class="svc-card__media">
+          <svg class="art art--trip" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración de una onda de falla que dispara un relevador de protección">
+            <rect width="300" height="400" fill="#0A1330"/>
+            <g stroke="#ffffff12" stroke-width="1"><path d="M0 100H300M0 200H300M0 300H300M75 0V400M150 0V400M225 0V400"/></g>
+            <path class="art__wave" pathLength="1" d="M0 210C20 150 40 150 60 210S100 270 120 210S160 150 180 210L196 210L204 70L216 330L226 210H300" fill="none" stroke="#4F8CFF" stroke-width="3.5" stroke-linejoin="round"/>
+            <g class="art__trip"><rect x="92" y="300" width="116" height="40" rx="6" fill="#FF5B14"/><text x="150" y="327" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-weight="500" font-size="18" letter-spacing="3" fill="#fff">TRIP</text></g>
+          </svg>
+        </div>
+        <span class="svc-card__num">04</span>
+        <div class="svc-card__body"><span class="pill">Protección</span><h3>Relevadores de protección</h3><p>Mantenimiento, instalación y calibración de relevadores multifuncionales.</p></div>
+      </article>
+      <article class="svc-card mk">
+        <div class="svc-card__media"><img class="svc-card__img" src="assets/img/020-whatsapp-image-20261210-010951.jpg" alt="Transformador de potencia en una subestación eléctrica exterior" width="1600" height="1067" loading="lazy" decoding="async" style="object-position:80% 50%"></div>
+        <span class="svc-card__num">05</span>
+        <div class="svc-card__body"><span class="pill">Subestaciones</span><h3>Subestaciones</h3><p>Mantenimiento y adecuaciones en subestaciones eléctricas.</p></div>
+      </article>
+      <article class="svc-card svc-card--art mk">
+        <div class="svc-card__media">
+          <svg class="art art--gen" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración de un rotor girando con un rayo, símbolo de generadores de respaldo">
+            <rect width="300" height="400" fill="#0F1D4A"/>
+            <g stroke="#ffffff12" stroke-width="1"><path d="M0 100H300M0 200H300M0 300H300M75 0V400M150 0V400M225 0V400"/></g>
+            <g class="art__rotor"><circle cx="150" cy="190" r="104" fill="none" stroke="#4F8CFF" stroke-width="2" stroke-dasharray="3 8"/><circle cx="150" cy="190" r="84" fill="none" stroke="#D9A21B" stroke-width="6"/><g stroke="#D9A21B" stroke-width="6" stroke-linecap="round"><path d="M150 106V274M66 190H234M90.6 130.6L209.4 249.4M209.4 130.6L90.6 249.4"/></g></g>
+            <polygon class="art__bolt" points="162,120 128,200 152,200 138,262 184,170 158,170" fill="#F2CB5A"/>
+          </svg>
+        </div>
+        <span class="svc-card__num">06</span>
+        <div class="svc-card__body"><span class="pill">Respaldo</span><h3>Renta de generadores</h3><p>Energía de respaldo cuando su operación no puede esperar.</p></div>
+      </article>
+      <article class="svc-card mk">
+        <div class="svc-card__media"><img class="svc-card__img" src="assets/img/012-whatsapp-image-20261210-002609.jpg" alt="Maniobra y montaje de un motor industrial verde en planta" width="1600" height="1067" loading="lazy" decoding="async" style="object-position:55% 50%"></div>
+        <span class="svc-card__num">07</span>
+        <div class="svc-card__body"><span class="pill">Taller y planta</span><h3>Metal‑mecánico y maniobras</h3><p>Torno, soldadura y maniobras industriales para mover, montar y ajustar su equipo.</p></div>
+      </article>
+
+      <div class="svc__end">
+        <h3>¿No ve su caso aquí?</h3>
+        <p>Cuéntenos qué equipo tiene y qué está pasando. Le decimos con claridad cómo ayudarle.</p>
+        <a class="btn btn--gold" href="#contacto" data-wa="Hola, estoy listo para hablar. Mi caso no aparece en su lista de servicios y quiero platicarlo.">Estoy listo, hablemos</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ZOOM: CADA BOBINA CUENTA ========== -->
+<section class="zoom dark" id="taller" data-theme="dark" aria-labelledby="h-zoom">
+  <div class="zoom__sticky">
+    <div class="zoom__bg" aria-hidden="true">
+      <svg viewBox="0 0 1200 200" preserveAspectRatio="none" fill="none"><path class="zecg" pathLength="1" d="M0 60H380L400 60L420 20L450 100L470 60H1200" stroke="#D9A21B" stroke-width="2" opacity=".5"/><path class="zecg" pathLength="1" d="M0 150H700L720 150L740 120L770 180L790 150H1200" stroke="#4F8CFF" stroke-width="2" opacity=".5"/></svg>
+    </div>
+    <div class="zoom__frame">
+      <div class="zoom__clip">
+        <img src="assets/img/006-whatsapp-image-20261210-002311.jpg" alt="Embobinado de un transformador en el taller de DAYASA" width="1600" height="1067" loading="lazy" decoding="async">
+      </div>
+    </div>
+    <div class="zoom__shade" aria-hidden="true"></div>
+    <div class="container zoom__txt">
+      <p class="label label--gold">// 03 · Taller</p>
+      <h2 id="h-zoom">Cada bobina cuenta.</h2>
+      <p>Desarmamos, embobinamos, aislamos y probamos motores y transformadores de baja, media y alta tensión. Lo que sale de nuestras manos vuelve a trabajar.</p>
+      <ul class="glass-chips"><li>Embobinado</li><li>Aislamiento</li><li>Pruebas finales</li></ul>
+      <a class="btn btn--gold" href="#contacto" data-wa="Hola, quiero que revisen mi equipo. Es un motor o transformador que necesita diagnóstico y posible embobinado.">Quiero que revisen mi equipo</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== LABORATORIO ========== -->
+<section class="sec lab dark" id="laboratorio" data-theme="dark" aria-labelledby="h-lab">
+  <div class="container">
+    <div class="sec__head">
+      <p class="label label--gold rv">// 04 · Laboratorio</p>
+      <h2 class="rv" id="h-lab">El laboratorio donde la falla se vuelve visible.</h2>
+      <p class="sec__sub rv">Elija una prueba y vea cómo la medimos.</p>
+    </div>
+    <div class="lab__grid">
+      <div class="lab__list" id="tabs" role="tablist" aria-label="Pruebas eléctricas" aria-orientation="vertical">
+        <button role="tab" type="button" aria-selected="true" data-d="Mide qué tan bien resiste el aislamiento de devanados y cables."><span class="n">01</span><span>Resistencia de aislamiento</span></button>
+        <button role="tab" type="button" aria-selected="false" data-d="Confirma la continuidad y la calidad de conexiones y devanados."><span class="n">02</span><span>Resistencia óhmica</span></button>
+        <button role="tab" type="button" aria-selected="false" data-d="Pone a prueba el aislamiento entre espiras con pulsos de alto voltaje."><span class="n">03</span><span>Prueba de impulso (surge)</span></button>
+        <button role="tab" type="button" aria-selected="false" data-d="Verifica que el transformador entregue la relación que marca su placa, monofásico o trifásico."><span class="n">04</span><span>Relación de transformación TTR</span></button>
+        <button role="tab" type="button" aria-selected="false" data-d="Ubica puntos calientes con cámara infrarroja, sin tocar el equipo."><span class="n">05</span><span>Termografía</span></button>
+        <button role="tab" type="button" aria-selected="false" data-d="Simula condiciones de falla para comprobar protecciones."><span class="n">06</span><span>Inyección de corriente</span></button>
+        <button role="tab" type="button" aria-selected="false" data-d="Pruebas a variadores y equipos de electrónica de potencia."><span class="n">07</span><span>Electrónica de potencia</span></button>
+        <button role="tab" type="button" aria-selected="false" data-d="Asegura que abran y cierren cuando deben."><span class="n">08</span><span>Interruptores</span></button>
+        <button role="tab" type="button" aria-selected="false" data-d="Verifica que la falla se disipe de forma segura."><span class="n">09</span><span>Sistemas de tierras</span></button>
+        <button role="tab" type="button" aria-selected="false" data-d="Comprueba secuencia y correspondencia de fases antes de energizar."><span class="n">10</span><span>Faseo</span></button>
+        <button role="tab" type="button" aria-selected="false" data-d="Detecta armónicos, caídas y variaciones que dañan sus equipos."><span class="n">11</span><span>Calidad de la energía</span></button>
+        <button role="tab" type="button" aria-selected="false" data-d="Evalúa el estado del aislamiento y el uso de la energía."><span class="n">12</span><span>Factor de potencia</span></button>
+        <button role="tab" type="button" aria-selected="false" data-d="Determina cuánto voltaje soporta el aislante antes de fallar."><span class="n">13</span><span>Rigidez dieléctrica</span></button>
+      </div>
+      <div class="lab__panel">
+        <div class="scope mk" role="tabpanel" aria-live="polite">
+          <span class="scope__tag">Simulación · No es una lectura real</span>
+          <canvas id="cvLab" aria-label="Simulación visual de la prueba seleccionada"></canvas>
+        </div>
+        <h3 id="labTitle">Resistencia de aislamiento</h3>
+        <p id="labDesc">Mide qué tan bien resiste el aislamiento de devanados y cables.</p>
+        <a class="btn btn--gold" id="labCta" href="#contacto" data-wa="Hola, quiero la prueba de resistencia de aislamiento en mi equipo.">Quiero esta prueba en mi equipo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CIFRAS Y POR QUÉ ========== -->
+<section class="sec light" id="cifras" data-theme="light" aria-labelledby="h-cifras">
+  <div class="container">
+    <div class="sec__head">
+      <p class="label rv">// Por qué DAYASA</p>
+      <h2 class="rv" id="h-cifras">Hecho para la industria mecánico‑eléctrica del país.</h2>
+    </div>
+    <div class="stats">
+      <div class="stat rv" style="--d:0ms"><b data-count="7">7</b><span>líneas de servicio</span></div>
+      <div class="stat rv" style="--d:80ms"><b data-count="13">13</b><span>pruebas eléctricas</span></div>
+      <div class="stat rv" style="--d:160ms"><b data-count="3">3</b><span>niveles de tensión: baja, media y alta</span></div>
+      <div class="stat rv" style="--d:240ms"><b class="stat__txt">L–V</b><span>8:00 a 17:00 h</span></div>
+    </div>
+    <div class="why">
+      <div class="rv" style="--d:0ms"><article class="tilt"><svg class="tilt__ico" viewBox="0 0 48 48" fill="none" stroke="#D9A21B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="6" width="24" height="36" rx="3"/><path d="M12 42h24M30 24v2"/></svg><h3>Una sola puerta</h3><p>Pruebas, taller y campo con el mismo equipo.</p></article></div>
+      <div class="rv" style="--d:80ms"><article class="tilt"><svg class="tilt__ico" viewBox="0 0 48 48" fill="none" stroke="#D9A21B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M27 4 12 27h11l-3 17 16-24H25z"/></svg><h3>Baja, media y alta tensión</h3><p>Sin cambiar de proveedor al subir de nivel.</p></article></div>
+      <div class="rv" style="--d:160ms"><article class="tilt"><svg class="tilt__ico" viewBox="0 0 48 48" fill="none" stroke="#D9A21B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="21" cy="21" r="12"/><path d="m30 30 12 12M16 21h4l2-4 3 8 2-4h2"/></svg><h3>Diagnóstico primero</h3><p>Medimos antes de intervenir para reparar solo lo necesario.</p></article></div>
+      <div class="rv" style="--d:0ms"><article class="tilt"><svg class="tilt__ico" viewBox="0 0 48 48" fill="none" stroke="#D9A21B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 42V22l12 7V22l12 7V12h10v30zM11 42v-6M23 42v-6M35 42v-6"/></svg><h3>Taller y campo</h3><p>Trabajamos en su planta o en nuestro taller.</p></article></div>
+      <div class="rv" style="--d:80ms"><article class="tilt"><svg class="tilt__ico" viewBox="0 0 48 48" fill="none" stroke="#D9A21B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="7"/><path d="M24 4v7M24 37v7M4 24h7M37 24h7M10 10l5 5M33 33l5 5M38 10l-5 5M15 33l-5 5"/></svg><h3>Maniobras industriales</h3><p>Movemos, montamos y alineamos su equipo.</p></article></div>
+      <div class="rv" style="--d:160ms"><article class="tilt"><svg class="tilt__ico" viewBox="0 0 48 48" fill="none" stroke="#D9A21B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10h36v24H22l-10 8v-8H6z"/><path d="M15 20h18M15 26h10"/></svg><h3>Respuesta directa</h3><p>Hable por WhatsApp o correo con quien resuelve.</p></article></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== GALERÍA ========== -->
+<section class="sec white" id="trabajos" data-theme="light" aria-labelledby="h-trab">
+  <div class="container">
+    <div class="sec__head">
+      <p class="label rv">// 05 · Trabajos</p>
+      <h2 class="rv" id="h-trab">Así se ve nuestro trabajo en campo.</h2>
+    </div>
+    <div class="bento" id="tiles">
+      <figure class="tile tile--a rv-c"><button type="button" class="tile__btn" aria-label="Ampliar foto: Pruebas eléctricas en campo"><img src="assets/img/005-whatsapp-image-20261210-002311.jpg" alt="Pruebas eléctricas en campo con equipo de medición" width="1600" height="1067" loading="lazy" decoding="async"><span class="tile__cur"></span><figcaption>Pruebas eléctricas en campo</figcaption></button></figure>
+      <figure class="tile tile--b rv-c"><button type="button" class="tile__btn" aria-label="Ampliar foto: Devanado de estator por dentro"><img src="assets/img/022-whatsapp-image-20261210-011230.jpg" alt="Devanado de estator visto por dentro" width="900" height="1200" loading="lazy" decoding="async"><span class="tile__cur"></span><figcaption>Devanado de estator por dentro</figcaption></button></figure>
+      <figure class="tile tile--c rv-c"><button type="button" class="tile__btn" aria-label="Ampliar foto: Conexión de terminales en motor"><img src="assets/img/010-whatsapp-image-20261210-002446.jpg" alt="Conexión de terminales y cables en la caja de un motor" width="1200" height="1600" loading="lazy" decoding="async"><span class="tile__cur"></span><figcaption>Conexión de terminales en motor</figcaption></button></figure>
+      <figure class="tile tile--d rv-c"><button type="button" class="tile__btn" aria-label="Ampliar foto: Nuestro equipo de trabajo"><img src="assets/img/015-whatsapp-image-20261210-002836.jpg" alt="Equipo de trabajo de DAYASA con uniforme y equipo de seguridad" width="1200" height="1200" loading="lazy" decoding="async"><span class="tile__cur"></span><figcaption>Nuestro equipo de trabajo</figcaption></button></figure>
+      <figure class="tile tile--e rv-c"><button type="button" class="tile__btn" aria-label="Ampliar foto: Montaje de motor industrial"><img src="assets/img/012-whatsapp-image-20261210-002609.jpg" alt="Montaje de un motor industrial en planta" width="1600" height="1067" loading="lazy" decoding="async"><span class="tile__cur"></span><figcaption>Montaje de motor industrial</figcaption></button></figure>
+    </div>
+    <div class="gal__close rv">
+      <p>Cada equipo que entra a revisión sale con pruebas que respaldan su estado. Así trabajamos, en taller y en planta.</p>
+      <a class="btn btn--navy" href="#contacto" data-wa="Hola, quiero un trabajo como los que muestran en su página, en mi planta.">Quiero un trabajo así en mi planta</a>
+    </div>
+  </div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Galería ampliada">
+  <button class="lb__x" type="button" aria-label="Cerrar" data-lb="close">×</button>
+  <button class="lb__nav lb__nav--p" type="button" aria-label="Foto anterior" data-lb="prev">‹</button>
+  <figure><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb__nav lb__nav--n" type="button" aria-label="Foto siguiente" data-lb="next">›</button>
+</dialog>
+
+<!-- ========== PROCESO ========== -->
+<section class="sec light" id="proceso" data-theme="light" aria-labelledby="h-proc">
+  <div class="container">
+    <div class="sec__head">
+      <p class="label rv">// 06 · Proceso</p>
+      <h2 class="rv" id="h-proc">Del primer mensaje al equipo en marcha.</h2>
+    </div>
+    <div class="proc" id="proc">
+      <svg class="proc__svg" id="procSvg" width="40" viewBox="0 0 40 1000" aria-hidden="true"><path id="procBase" d="M20 0V1000" fill="none" stroke="#D9DFEC" stroke-width="3"/><path id="procPath" d="M20 0V1000" fill="none" stroke="#D9A21B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle id="procDot" cx="20" cy="0" r="7" fill="#F2CB5A" opacity="0"/></svg>
+      <ol class="proc__list">
+        <li class="step"><span class="step__n">01</span><div class="step__b"><h3>Cuéntenos</h3><p>Escríbanos qué equipo es y qué está pasando.</p></div></li>
+        <li class="step"><span class="step__n">02</span><div class="step__b"><h3>Diagnosticamos</h3><p>Probamos y medimos para saber el estado real.</p></div></li>
+        <li class="step"><span class="step__n">03</span><div class="step__b"><h3>Planeamos</h3><p>Le explicamos qué hace falta y cómo intervenir.</p></div></li>
+        <li class="step"><span class="step__n">04</span><div class="step__b"><h3>Intervenimos</h3><p>Mantenimiento, embobinado, calibración o maniobra, en taller o en planta.</p></div></li>
+        <li class="step"><span class="step__n">05</span><div class="step__b"><h3>Probamos y entregamos</h3><p>Pruebas finales para devolverle el equipo trabajando.</p></div></li>
+      </ol>
+    </div>
+    <div class="proc__cta rv"><a class="btn btn--gold" href="#contacto" data-wa="Hola, estoy listo para empezar. Quiero iniciar el proceso con un diagnóstico.">Estoy listo para empezar</a></div>
+  </div>
+</section>
+
+<!-- ========== AUTODIAGNÓSTICO ========== -->
+<section class="sec diag dark" id="senales" data-theme="dark" aria-labelledby="h-diag">
+  <div class="container diag__grid">
+    <div class="diag__left">
+      <p class="label label--gold rv">// 07 · Autodiagnóstico</p>
+      <h2 class="rv" id="h-diag">¿Su equipo está dando señales?</h2>
+      <p class="sec__sub rv">Marque lo que ha notado. Le ayudamos a priorizar.</p>
+      <fieldset class="signals rv" id="signals">
+        <legend class="sr">Señales que ha notado en su equipo</legend>
+        <label class="sw"><input type="checkbox" value="Se calienta más de lo normal"><span class="sw__ui"></span><span>Se calienta más de lo normal</span></label>
+        <label class="sw"><input type="checkbox" value="Vibra o suena distinto"><span class="sw__ui"></span><span>Vibra o suena distinto</span></label>
+        <label class="sw"><input type="checkbox" value="Dispara la protección"><span class="sw__ui"></span><span>Dispara la protección</span></label>
+        <label class="sw"><input type="checkbox" value="Lleva tiempo sin pruebas ni mantenimiento"><span class="sw__ui"></span><span>Lleva tiempo sin pruebas ni mantenimiento</span></label>
+        <label class="sw"><input type="checkbox" value="Tuvo un paro o falla reciente"><span class="sw__ui"></span><span>Tuvo un paro o falla reciente</span></label>
+        <label class="sw"><input type="checkbox" value="Voy a energizar un equipo nuevo o reparado"><span class="sw__ui"></span><span>Voy a energizar un equipo nuevo o reparado</span></label>
+      </fieldset>
+    </div>
+    <div class="diag__right rv-s">
+      <div class="gauge">
+        <svg viewBox="0 0 240 150" role="img" aria-label="Medidor de señales de falla">
+          <defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#4F8CFF"/><stop offset=".5" stop-color="#F2CB5A"/><stop offset="1" stop-color="#FF5B14"/></linearGradient></defs>
+          <path d="M20 125A100 100 0 0 1 220 125" fill="none" stroke="#ffffff1a" stroke-width="14" stroke-linecap="round"/>
+          <path d="M20 125A100 100 0 0 1 220 125" fill="none" stroke="url(#gg)" stroke-width="14" stroke-linecap="round"/>
+          <g id="gTicks" stroke="#9AA8CC" stroke-width="1.5"></g>
+          <g id="needle" transform="rotate(-90 120 125)"><path d="M120 125L116 40L120 28L124 40Z" fill="#fff"/></g>
+          <circle cx="120" cy="125" r="11" fill="#D9A21B"/><circle cx="120" cy="125" r="4" fill="#0A1330"/>
+        </svg>
+        <p class="gauge__lbl" id="gaugeLbl" aria-live="polite">Sin señales marcadas</p>
+        <p class="gauge__note">Orientativo: el diagnóstico real requiere pruebas en sitio.</p>
+        <a class="btn btn--gold" id="diagBtn" href="#contacto" data-wa="Hola, quiero ayuda para priorizar la revisión de mi equipo.">Enviar mis señales por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACTO ========== -->
+<section class="sec contact dark" id="contacto" data-theme="dark" aria-labelledby="h-contacto">
+  <div class="contact__bg" aria-hidden="true"><img src="assets/img/007-whatsapp-image-20261210-002311.jpg" alt="" width="900" height="1200" loading="lazy" decoding="async"></div>
+  <canvas class="contact__cv" id="cvContact" aria-hidden="true"></canvas>
+  <div class="container">
+    <div class="sec__head">
+      <p class="label label--gold rv">// 08 · Contacto</p>
+      <h2 class="rv" id="h-contacto">Estoy listo para que revisen mi equipo.</h2>
+    </div>
+    <div class="contact__grid">
+      <div class="contact__info">
+        <div class="glass rv"><p class="k">Dirección</p><address>Avenida del Puente 132, Col. Las Américas, C.P. 96490, Coatzacoalcos, Veracruz</address><a class="btn btn--ghost btn--sm" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+del+Puente+132+Las+Am%C3%A9ricas+Coatzacoalcos+Veracruz" target="_blank" rel="noopener">Cómo llegar</a></div>
+        <div class="glass rv"><p class="k">Teléfonos</p><p><a href="tel:+529212155356">921 215 53 56</a> · <a href="tel:+529212031819">921 203 18 19</a></p></div>
+        <div class="glass rv"><p class="k">Correo</p><p><a href="mailto:dayasasolucionesysuministros@gmail.com">dayasasolucionesysuministros@gmail.com</a></p></div>
+        <div class="glass rv"><p class="k">Horario</p><p>Lunes a viernes, 8:00 a 17:00 h</p><p class="k k--sp">TikTok</p><p><a href="https://www.tiktok.com/@suministrosatm" target="_blank" rel="noopener">@suministrosatm</a></p></div>
+        <div class="map rv"><iframe title="Mapa de ubicación de DAYASA en Coatzacoalcos" src="https://www.google.com/maps?q=Avenida+del+Puente+132+Las+Américas+Coatzacoalcos+Veracruz&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      </div>
+      <form class="form glass rv" id="form" novalidate>
+        <h3>Cuéntenos qué está pasando</h3>
+        <div class="f"><label for="fNombre">Nombre *</label><input id="fNombre" name="nombre" type="text" autocomplete="name" required aria-describedby="eNombre"><span class="err" id="eNombre" role="alert"></span></div>
+        <div class="f"><label for="fEmpresa">Empresa</label><input id="fEmpresa" name="empresa" type="text" autocomplete="organization"></div>
+        <div class="f"><label for="fTel">Teléfono</label><input id="fTel" name="tel" type="tel" autocomplete="tel" inputmode="tel"></div>
+        <div class="f2">
+          <div class="f"><label for="fEquipo">Tipo de equipo</label><select id="fEquipo" name="equipo"><option>Motor</option><option>Transformador</option><option>Subestación</option><option>Relevadores</option><option>Generador</option><option>Otro</option></select></div>
+          <div class="f"><label for="fTension">Nivel de tensión</label><select id="fTension" name="tension"><option>Baja</option><option>Media</option><option>Alta</option><option>No lo sé</option></select></div>
+        </div>
+        <div class="f"><label for="fMsg">Cuéntenos qué está pasando</label><textarea id="fMsg" name="msg" rows="4"></textarea></div>
+        <button class="btn btn--gold wa-only" type="submit">Quiero mi cotización por WhatsApp</button>
+        <p class="form__note">Al enviar se abre WhatsApp con su mensaje listo. También puede escribirnos por correo.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ========== PIE ========== -->
+<footer class="foot dark" data-theme="dark">
+  <svg class="foot__ecg" viewBox="0 0 1200 40" preserveAspectRatio="none" fill="none" aria-hidden="true"><path pathLength="1" d="M0 20H500L520 20L534 4L552 36L566 14L578 20H1200" stroke="#D9A21B" stroke-width="2"/></svg>
+  <div class="container foot__in">
+    <div class="foot__brand">
+      <div class="foot__logo"><img src="assets/logo.png" alt="Logotipo de Soluciones y Suministros DAYASA" width="220" height="113" loading="lazy" decoding="async"></div>
+      <p>Especialistas en pruebas eléctricas, diagnóstico y mantenimiento de equipos eléctricos.</p>
+      <a class="btn btn--gold" href="#contacto" data-wa="Hola, quiero hablar con un especialista de DAYASA.">Hablar con un especialista</a>
+    </div>
+    <nav class="foot__col" aria-label="Pie de página">
+      <h3>Navegación</h3>
+      <a href="#servicios">Servicios</a><a href="#laboratorio">Laboratorio</a><a href="#trabajos">Trabajos</a><a href="#proceso">Proceso</a><a href="#contacto">Contacto</a>
+    </nav>
+    <div class="foot__col">
+      <h3>Contacto</h3>
+      <a href="tel:+529212155356">921 215 53 56</a>
+      <a href="tel:+529212031819">921 203 18 19</a>
+      <a href="mailto:dayasasolucionesysuministros@gmail.com">dayasasolucionesysuministros@gmail.com</a>
+      <span>Lunes a viernes, 8:00 a 17:00 h</span>
+      <a href="https://www.tiktok.com/@suministrosatm" target="_blank" rel="noopener">TikTok @suministrosatm</a>
+    </div>
+  </div>
+  <p class="foot__legal container">© 2026 Soluciones y Suministros DAYASA S.A. de C.V. · Coatzacoalcos, Veracruz</p>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<div class="waf wa-only" id="waf">
+  <span class="waf__bubble" id="wafBubble">¿Hablamos?</span>
+  <a class="waf__btn" id="wafBtn" href="#contacto" aria-label="Escribir a DAYASA por WhatsApp" data-wa="Hola, quiero información sobre sus servicios de pruebas eléctricas y mantenimiento."><svg width="30" height="30" aria-hidden="true"><use href="#ico-wa"/></svg></a>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
