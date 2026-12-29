@@ -342,7 +342,7 @@ const WHATSAPP_NUMBER = "529212031819";
         c.classList.toggle("is-active", d < innerWidth * 0.34);
       });
       num.textContent = String(best + 1).padStart(2, "0");
-      bar.style.transform = `scaleX(${(0.14 + p * 0.86).toFixed(3)})`;
+      bar.style.transform = `scaleX(${(1 / cards.length + p * (1 - 1 / cards.length)).toFixed(3)})`;
     };
     setup(); update();
     scrollFns.push(update);
@@ -350,6 +350,13 @@ const WHATSAPP_NUMBER = "529212031819";
     addEventListener("resize", () => { setup(); update(); });
     addEventListener("load", () => { setup(); update(); });
     $$("img", track).forEach((im) => im.addEventListener("load", () => { setup(); update(); }));
+    // video de las tarjetas: solo se reproduce cuando está a la vista
+    if (!reduced && "IntersectionObserver" in window) {
+      const vio = new IntersectionObserver((es) => es.forEach((en) => {
+        if (en.isIntersecting) en.target.play().catch(() => {}); else en.target.pause();
+      }), { threshold: 0.25 });
+      $$("video", track).forEach((v) => vio.observe(v));
+    }
   }, "servicios");
 
   /* ---------- Zoom «Cada bobina cuenta» ---------- */
